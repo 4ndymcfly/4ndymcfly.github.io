@@ -10,9 +10,6 @@
   icon: "fa fa-cube"
   url: "https://app.hackthebox.com/profile/1357718"
 
-- type: linkedin
-  icon: "fa-brands fa-linkedin"
-  url:  "https://www.linkedin.com/in/andres-lorente/"               
 
 - type: email
   icon: "fas fa-envelope"
@@ -27,9 +24,6 @@
 #   icon: 'fab fa-mastodon'   # icons powered by <https://fontawesome.com/>
 #   url:  ''                  # Fill with your Mastodon account page, rel="me" will be applied for verification
 #
-# - type: linkedin
-#   icon: 'fab fa-linkedin'   # icons powered by <https://fontawesome.com/>
-#   url:  ''                  # Fill with your Linkedin homepage
 #
 # - type: stack-overflow
 #   icon: 'fab fa-stack-overflow'
